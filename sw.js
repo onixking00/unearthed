@@ -1,5 +1,5 @@
-// Unearthed service worker: makes the game load offline once it has been opened online.
-const CACHE = "unearthed-v4";
+﻿// Unearthed service worker: makes the game load offline once it has been opened online.
+const CACHE = "unearthed-v12";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./aurigonix.webp"];
 
 self.addEventListener("install", e => {
